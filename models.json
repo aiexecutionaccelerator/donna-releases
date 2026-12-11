@@ -20,20 +20,20 @@
   ],
   "openai": [
     {
-      "id": "gpt-6.2-sol",
-      "label": "Sol"
-    },
-    {
-      "id": "gpt-6.2-sol-healthcare",
-      "label": "Healthcare"
-    },
-    {
-      "id": "gpt-6.2-astra-healthcare",
-      "label": "Healthcare"
-    },
-    {
-      "id": "gpt-6.2-astra",
+      "id": "gpt-6.3-astra",
       "label": "Astra"
+    },
+    {
+      "id": "gpt-6.3-astra-healthcare",
+      "label": "Healthcare"
+    },
+    {
+      "id": "gpt-6-luna-healthcare",
+      "label": "Healthcare"
+    },
+    {
+      "id": "gpt-6.1-terra-healthcare",
+      "label": "Healthcare"
     },
     {
       "id": "gpt-5.6-sol",
